@@ -1,0 +1,51 @@
+<?php
+
+// Pesan validasi Bahasa Indonesia. Pesan yang tidak ada di sini otomatis memakai bahasa Inggris bawaan Laravel.
+return [
+    'required' => ':attribute wajib diisi.',
+    'string'   => ':attribute harus berupa teks.',
+    'email'    => ':attribute harus berupa alamat email yang valid.',
+    'integer'  => ':attribute harus berupa angka bulat.',
+    'numeric'  => ':attribute harus berupa angka.',
+    'unique'   => ':attribute sudah digunakan.',
+    'image'    => ':attribute harus berupa gambar.',
+    'mimes'    => ':attribute harus berupa file bertipe: :values.',
+    'uploaded' => ':attribute gagal diunggah. Ukuran file mungkin terlalu besar.',
+    'max' => [
+        'numeric' => ':attribute tidak boleh lebih dari :max.',
+        'file'    => 'Ukuran :attribute tidak boleh lebih dari :max KB.',
+        'string'  => ':attribute tidak boleh lebih dari :max karakter.',
+        'array'   => ':attribute tidak boleh lebih dari :max item.',
+    ],
+    'min' => [
+        'numeric' => ':attribute minimal :min.',
+        'file'    => 'Ukuran :attribute minimal :min KB.',
+        'string'  => ':attribute minimal :min karakter.',
+        'array'   => ':attribute minimal :min item.',
+    ],
+
+    'attributes' => [
+        'email'           => 'Email',
+        'password'        => 'Password',
+        'nama'            => 'Nama',
+        'kategori'        => 'Kategori',
+        'deskripsi'       => 'Deskripsi',
+        'harga'           => 'Harga',
+        'foto'            => 'Foto',
+        'jam_operasional' => 'Jam operasional',
+        'judul'           => 'Judul',
+        'isi'             => 'Isi artikel',
+        'penulis'         => 'Penulis',
+        'gambar'          => 'Gambar',
+        'nama_perusahaan' => 'Nama perusahaan',
+        'tagline'         => 'Tagline',
+        'visi'            => 'Visi',
+        'misi'            => 'Misi',
+        'alamat'          => 'Alamat',
+        'telepon'         => 'Telepon / WhatsApp',
+        'instagram'       => 'Instagram',
+        'logo'            => 'Logo',
+        'kontak'          => 'Email / WhatsApp',
+        'pesan'           => 'Pesan',
+    ],
+];
