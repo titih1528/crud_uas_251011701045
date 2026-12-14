@@ -19,7 +19,7 @@
         <label class="form-label">Password</label>
         <div class="input-group mb-3">
             <input type="password" name="password" id="password" class="form-control" placeholder="Masukkan Password">
-            <button type="button" id="mata" class="btn btn-outline-secondary" aria-label="Tampilkan password">&#128065;</button>
+            <button type="button" id="mata" class="btn btn-outline-secondary" aria-label="Tampilkan password"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
         </div>
         <p class="small text-muted">LintasRel: <b>lintasrel@admin.com</b>/<b>rel#12345</b></p>
         <button class="btn btn-amber w-100">Login</button>
@@ -30,7 +30,7 @@
     mata.addEventListener('click', () => {
         const tampil = kolom.type === 'password';
         kolom.type = tampil ? 'text' : 'password';
-        mata.innerHTML = tampil ? '&#128584;' : '&#128065;';
+        mata.innerHTML = tampil ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg>' : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
         mata.setAttribute('aria-label', tampil ? 'Sembunyikan password' : 'Tampilkan password');
     });
 </script>
